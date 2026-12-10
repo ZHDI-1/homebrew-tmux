@@ -1,18 +1,18 @@
 class Tmux < Formula
   desc "Tmux terminal multiplexer with the io256 PTY reader"
   homepage "https://github.com/ZHDI-1/tmux"
-  version "3.9-io256.4"
+  version "3.9-io256.5"
   license "ISC"
   depends_on macos: :sequoia
 
   on_arm do
-    url "https://github.com/ZHDI-1/tmux/releases/download/v3.9-io256.4/tmux-io256-v3.9-io256.4-macos-arm64.tar.gz"
-    sha256 "28d5791553c3d0bf935eb47a409bdc40d2a87515b9ca61f0216a91723b3afd3c"
+    url "https://github.com/ZHDI-1/tmux/releases/download/v3.9-io256.5/tmux-io256-v3.9-io256.5-macos-arm64.tar.gz"
+    sha256 "e54101165a3599940fc44d58bbb860cd92b188e015d012d89589b8e18c1e7727"
   end
 
   on_intel do
-    url "https://github.com/ZHDI-1/tmux/releases/download/v3.9-io256.4/tmux-io256-v3.9-io256.4-macos-x86_64.tar.gz"
-    sha256 "74419312b177e85ce7e16b5afed075c02bf43fc9b6a53e53a96fe8f0f58b9af9"
+    url "https://github.com/ZHDI-1/tmux/releases/download/v3.9-io256.5/tmux-io256-v3.9-io256.5-macos-x86_64.tar.gz"
+    sha256 "9e907c2fbb6a346f5e179114467016ab4285052ef5b1e54d8889365099378c67"
   end
 
   def install
